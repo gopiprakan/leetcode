@@ -34,6 +34,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/gopiprakan/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/gopiprakan/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gopiprakan/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gopiprakan/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gopiprakan/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gopiprakan/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gopiprakan/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -156,6 +157,7 @@
 | [0678-valid-parenthesis-string](https://github.com/gopiprakan/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gopiprakan/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/gopiprakan/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gopiprakan/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/gopiprakan/leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/gopiprakan/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gopiprakan/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -294,6 +296,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/gopiprakan/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gopiprakan/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -310,4 +313,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gopiprakan/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gopiprakan/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->

@@ -195,6 +195,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/gopiprakan/leetcode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/gopiprakan/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gopiprakan/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gopiprakan/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -344,4 +345,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gopiprakan/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gopiprakan/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
